@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Multi-Modal Audio-Visual Deepfake Detection (LAV-DF)
 
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/)
@@ -214,3 +215,6 @@ Below are the default settings configured in `config.py`:
 
 > [!TIP]
 > Precomputing features using `precompute_features.py` requires substantial disk space on your cache drive due to compressed `.npz` file storage for frames and mel features. Ensure your target drive has adequate capacity.
+=======
+# Mulitmodal-Deepfake-Detection
+>>>>>>> 646704fe475f0fd6f884e9a6029eef078195c10c
