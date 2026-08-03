@@ -1,0 +1,24 @@
+setting up parsers fro from
+
+setting up ejs for ejs pages
+    install ejs from npm
+    setup ejs as a view engine
+
+setting up public static files
+bacially we want to use css java script images 
+//__dirname: \Users\LENOVO\Desktop|miniproj  : path till your folder name 
+
+dynamic routing
+    dynamic routing
+    how to get data coming from the frontend at backend route
+
+    /author/harsh
+    /author/harshita
+we see  commoness hence we dont create many routes for this
+
+firstly go to bowser
+url likhiye naya jo aapko chahiye and press enter --> you'll see an error of GET
+and now create that url route
+res bhejiye kuchh bhejiye
+now ussi url ko dynamic banana hai so realise karo which part is dynamic
+and then uss part ke samne add colon(:)
